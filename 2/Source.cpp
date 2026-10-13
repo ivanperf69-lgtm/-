@@ -9,7 +9,179 @@ int main()
     SetConsoleCP(CP_UTF8);
     SetConsoleOutputCP(CP_UTF8);
 
-    const char* categories[3] = { "Фруктовые соки", "Овощные соки", "Чаи" };
+    while (true)
+    {
+        int x = 0;
+        int a = 0;
+        int b = 0;
+        double q = 0;
+        system("cls");
+        std::cout << "\t\t___ИП 'СОКИ АЛЕКСАНДР'___\n";
+        std::cout << "\n1 - ассортимент";
+        std::cout << "\n0 - выход\n";
+        std::cout << "выбор: ";
+
+        std::cin >> x;
+
+
+        if (x == 1)
+        {
+
+            
+
+            while (true)
+            {
+                system("cls");
+                std::cout << "\n1 - сок";
+                std::cout << "\n2 - чай";
+                std::cout << "\n0 - выход\n";
+                std::cout << "выбор: ";
+                std::cin >> a;
+
+
+                if (a == 1)
+                {
+                    
+                    
+                    while (true)
+                    {
+                        system("cls");
+                        std::cout << "\n1 - фруктовый сок";
+                        std::cout << "\n2 - овощной сок";
+                        std::cout << "\n0 - выход\n";
+                        std::cout << "выбор: ";
+                        std::cin >> b;
+                        
+
+
+
+                        if (b == 1)
+                        {
+                            system("cls");
+                            std::cout << "\n1 - яблочный";
+                            std::cout << "\n2 - апельсиновый";
+                            std::cout << "\n3 - абрикосовый";
+                            std::cout << "\n4 - грушевый";
+                            std::cout << "\n0 - назад\n";
+                            std::cout << "выбор: ";
+                            std::cin >> q;
+
+                            if (q == 1) {
+                                system("cls");
+                                std::cout << "выбирите сколько вам нужно литров яблочного сока: ";
+                            }
+                            else if (q == 2) {
+                                system("cls");
+                                std::cout << "выбирите сколько вам нужно литров апельсинового сока: ";
+                            }
+                            else if (q == 3) {
+                                system("cls");
+                                std::cout << "выбирите сколько вам нужно литров абрикосового сока: ";
+                            }
+                            else if (q == 4) {
+                                system("cls");
+                                std::cout << "выбирите сколько вам нужно литров грушевого сока: ";
+                            }
+
+
+                        }
+                        else if (b == 2) {
+                            system("cls");
+                            std::cout << "\n1 - томатный";
+                            std::cout << "\n2 - луковый";
+                            std::cout << "\n3 - огуречный";
+                            std::cout << "\n0 - назад\n";
+                            std::cout << "выбор: ";
+                            std::cin >> q;
+
+                            if (q == 1) {
+                                system("cls");
+                                std::cout << "выбирите сколько вам нужно литров томатного сока: ";
+                            }
+                            else if (q == 2) {
+                                system("cls");
+                                std::cout << "выбирите сколько вам нужно литров лукового сока: ";
+                            }
+                            else if (q == 3) {
+                                system("cls");
+                                std::cout << "выбирите сколько вам нужно литров огуречного сока: ";
+                            }
+                        }
+
+                        else if (b == 0)
+                        {
+                            break;
+                        }
+
+                    }
+
+                }
+
+
+
+                else if (a == 2)
+                {
+                    while (true)
+                    {
+
+                        system("cls");
+                        std::cout << "\n1 - чесночный";
+                        std::cout << "\n2 - петрушевый";
+                        std::cout << "\n0 - назад\n";
+
+                        std::cout << "выбор: ";
+                        std::cin >> q;
+
+
+                        if (q == 1)
+                        {
+                            system("cls");
+                            std::cout << "выбирите сколько вам нужно литров чесночного чая: ";
+                        }
+
+                        else if (q == 2)
+                        {
+                            system("cls");
+                            std::cout << "выбирите сколько вам нужно литров петрушевого чая: ";
+                        }
+
+                        else if (q == 0)
+                        {
+                            break;
+                        }
+
+                    }
+
+                }
+
+                else if (a == 0)
+                {
+                    break;
+                }
+
+
+
+
+            }
+
+        }
+
+        else if (x == 0)
+        {
+            break;
+        }
+
+        
+    }
+    
+    return 0;
+
+}
+
+
+/*
+
+ const char* categories[3] = { "Фруктовые соки", "Овощные соки", "Чаи" };
     const char* names[3][4] = {
         { "\n 1 Яблочный", "\n 2 Апельсиновый", "\n 3 Абрикосовый", "\n 4 Грушевый" },
         { "\n 1 Томатный", "\n 2 Луковый", "\n 3 Огуречный", "" },
@@ -18,17 +190,17 @@ int main()
 
     double prices[3][4] = {
         { 100.0, 120.0, 150.0, 110.0 },
-        { 90.0, 80.0, 70.0, 0.0 },    
-        { 200.0, 250.0, 0.0, 0.0 }   
+        { 90.0, 80.0, 70.0, 0.0 },
+        { 200.0, 250.0, 0.0, 0.0 }
     };
 
     int quantities[3][4] = { 0 };
 
-    double discountThreshold = 1000.0; 
+    double discountThreshold = 1000.0;
 
     bool isRunning = true;
     while (isRunning) {
-        system("cls"); 
+        system("cls");
         std::cout << "========================================\n";
         std::cout << "      МАГАЗИН 'СОКИ АЛЕКСАНДР'      ";
         std::cout << "\n========================================";
@@ -59,7 +231,7 @@ int main()
             std::cout << "0. Назад в главное меню";
 
             int itemNumber = 1;
-            int itemIndices[4]; 
+            int itemIndices[4];
 
             for (int i = 0; i < 4; i++) {
                 if (names[catIdx][i][0] != '\0') {
@@ -75,7 +247,7 @@ int main()
             std::cin >> itemChoice;
 
             if (itemChoice >= 1 && itemChoice < itemNumber) {
-                int realIdx = itemIndices[itemChoice - 1]; 
+                int realIdx = itemIndices[itemChoice - 1];
 
                 system("cls");
                 std::cout << "\nВы выбрали: " << names[catIdx][realIdx];
@@ -159,6 +331,209 @@ int main()
     std::cout << "\nИТОГО К ОПЛАТЕ: " << totalSum << " руб.";
     std::cout << "\n========================================";
     std::cout << "\nСпасибо за покупку!";
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    #include <iostream>
+#include <iomanip>
+#include <cstdlib>
+#include <windows.h> 
 
+
+int main() 
+{
+    SetConsoleCP(CP_UTF8);
+    SetConsoleOutputCP(CP_UTF8);
+
+    while (true)
+    {
+        int x = 0;
+        int a = 0;
+        int b = 0;
+        double q = 0;
+        system("cls");
+        std::cout << "\t\t___ИП 'СОКИ АЛЕКСАНДР'___\n";
+        std::cout << "\n1 - ассортимент";
+        std::cout << "\n0 - выход\n";
+        std::cout << "выбор: ";
+
+        std::cin >> x;
+
+
+        if (x == 1)
+        {
+
+            
+
+            while (true)
+            {
+                system("cls");
+                std::cout << "\n1 - сок";
+                std::cout << "\n2 - чай";
+                std::cout << "\n0 - выход\n";
+                std::cout << "выбор: ";
+                std::cin >> a;
+
+
+                if (a == 1)
+                {
+                    
+                    
+                    while (true)
+                    {
+                        system("cls");
+                        std::cout << "\n1 - фруктовый сок";
+                        std::cout << "\n2 - овощной сок";
+                        std::cout << "\n0 - выход\n";
+                        std::cout << "выбор: ";
+                        std::cin >> b;
+                        
+
+
+
+                        if (b == 1)
+                        {
+                            system("cls");
+                            std::cout << "\n1 - яблочный";
+                            std::cout << "\n2 - апельсиновый";
+                            std::cout << "\n3 - абрикосовый";
+                            std::cout << "\n4 - грушевый";
+                            std::cout << "\n0 - назад\n";
+                            std::cout << "выбор: ";
+                            std::cin >> q;
+
+                            if (q == 1) {
+                                system("cls");
+                                std::cout << "выбирите сколько вам нужно литров яблочного сока: ";
+                            }
+                            else if (q == 2) {
+                                system("cls");
+                                std::cout << "выбирите сколько вам нужно литров апельсинового сока: ";
+                            }
+                            else if (q == 3) {
+                                system("cls");
+                                std::cout << "выбирите сколько вам нужно литров абрикосового сока: ";
+                            }
+                            else if (q == 4) {
+                                system("cls");
+                                std::cout << "выбирите сколько вам нужно литров грушевого сока: ";
+                            }
+
+
+                        }
+                        else if (b == 2) {
+                            system("cls");
+                            std::cout << "\n1 - томатный";
+                            std::cout << "\n2 - луковый";
+                            std::cout << "\n3 - огуречный";
+                            std::cout << "\n0 - назад\n";
+                            std::cout << "выбор: ";
+                            std::cin >> q;
+
+                            if (q == 1) {
+                                system("cls");
+                                std::cout << "выбирите сколько вам нужно литров томатного сока: ";
+                            }
+                            else if (q == 2) {
+                                system("cls");
+                                std::cout << "выбирите сколько вам нужно литров лукового сока: ";
+                            }
+                            else if (q == 3) {
+                                system("cls");
+                                std::cout << "выбирите сколько вам нужно литров огуречного сока: ";
+                            }
+                        }
+
+                        else if (b == 0)
+                        {
+                            break;
+                        }
+
+                    }
+
+                }
+
+
+
+                else if (a == 2)
+                {
+                    while (true)
+                    {
+
+                        system("cls");
+                        std::cout << "\n1 - чесночный";
+                        std::cout << "\n2 - петрушевый";
+                        std::cout << "\n0 - назад\n";
+
+                        std::cout << "выбор: ";
+                        std::cin >> q;
+
+
+                        if (q == 1)
+                        {
+                            system("cls");
+                            std::cout << "выбирите сколько вам нужно литров чесночного чая: ";
+                        }
+
+                        else if (q == 2)
+                        {
+                            system("cls");
+                            std::cout << "выбирите сколько вам нужно литров петрушевого чая: ";
+                        }
+
+                        else if (q == 0)
+                        {
+                            break;
+                        }
+
+                    }
+
+                }
+
+                else if (a == 0)
+                {
+                    break;
+                }
+
+
+
+
+            }
+
+        }
+
+        else if (x == 0)
+        {
+            break;
+        }
+
+        
+    }
+    
     return 0;
-}
+
+}*/
+
+
+
